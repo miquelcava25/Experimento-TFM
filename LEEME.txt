@@ -1,0 +1,6 @@
+PROTOTIPO PILOTO — no usar todavía para recogida definitiva.
+1. Descomprimir. Publicar el contenido de esta carpeta en un alojamiento HTTPS (por ejemplo GitHub Pages). No publicar grabaciones de participantes en GitHub.
+2. Para probar en ordenador: ejecutar python -m http.server 8000 dentro de la carpeta y abrir http://localhost:8000. En móviles se requiere HTTPS.
+3. Introducir código ficticio, comprobar micrófono, completar 30 ítems, exportar ZIP y revisar audios y datos.json. Probar en Safari iOS y Chrome Android reales.
+4. Los audios se guardan en IndexedDB local, no en servidor. No borrar datos del navegador. La opción de recuperación exporta todas las respuestas locales, incluidas sesiones parciales. No hay reanudación automática. JSZip se carga desde CDN.
+5. Antes del estudio: validar consentimiento, traducción coreana, correspondencia de estímulos, privacidad, almacenamiento central seguro y gestión de fallos. No se recogen datos demográficos todavía. Implementación en JavaScript nativo, no jsPsych; pendiente de integración si se requiere.
